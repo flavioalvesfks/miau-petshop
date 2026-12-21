@@ -3,7 +3,7 @@ name: Format and verify MIAU Petshop
 on:
   push:
     branches:
-      - maintenance/miau-petshop-polish
+      - main
     paths:
       - .github/workflows/maintenance.yml
 
