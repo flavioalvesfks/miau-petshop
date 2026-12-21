@@ -1,33 +1,43 @@
 # MIAU — A sua pet shop do coração
 
-Projeto fictício de portfólio de Flávio Alves / Galeria FK’s. Landing page estática em HTML, CSS e JavaScript, sem etapa de build. GSAP e ScrollTrigger são servidos localmente.
+Uma landing page responsiva para uma pet shop fictícia, criada como projeto de portfólio para explorar a união entre identidade visual, experiência do usuário e desenvolvimento front-end.
 
-## Conteúdo
-- Apresentação da marca, categorias e seção sobre.
-- Vitrine com seis fotografias conceituais de produtos, filtros e detalhes em modal. Clicar na imagem ou em “Ver produto” mantém o filtro selecionado.
-- Quatro serviços em acordeões com descrição e contato pelo WhatsApp.
-- Galeria com 12 imagens ilustrativas, alt individual, carrossel de uma foto por vez e troca automática a cada quatro segundos.
-- Galeria ampliada em modal que ocupa a tela, com setas laterais, fechamento por botão ou Escape e navegação pelas setas do teclado.
-- Pausa do carrossel ao passar o cursor, focar controles, abrir um modal, sair da seção ou ocultar a aba. Respeito à preferência por movimento reduzido.
-- Instagram, contato e menus atualizados no header e footer.
+## Prévia
 
-## Editar no VS Code
-Abra esta pasta. Edite `index.html`, `css/style.css` e `js/script.js`. Para visualizar, use Live Server ou `python3 -m http.server 8000` e abra `http://localhost:8000`.
+![MIAU Petshop em desktop](images/preview-desktop.jpg)
 
-As imagens ficam em `images/`; o logo e favicon em `assets/`. As fontes Mosk e MoonBlossom ainda não foram fornecidas como arquivos web; o CSS mantém fontes alternativas.
+<p align="center">
+  <img src="images/preview-mobile.jpg" alt="MIAU Petshop em um celular" width="320">
+</p>
 
-## Contatos
-WhatsApp: https://wa.me/5574999504255
-Instagram e crédito Galeria FK’s: https://www.instagram.com/galeriafks
-Ambos abrem em nova aba. A chamada do Instagram é um link direto, sem API de feed.
+**[Visitar o site](https://flavioalvesfks.github.io/miau-petshop/)**
 
-`CONFIG` no início de `js/script.js` define contatos auxiliares. O mapa, endereço, horários, serviços e catálogo são demonstrativos e devem ser adaptados para um cliente real. Os links principais de WhatsApp e Instagram estão também no HTML.
+## Objetivo
 
-## Imagens
-As seis fotografias de produtos são geradas e conceituais; não representam produtos reais à venda. A galeria usa as 12 imagens fornecidas para o projeto, otimizadas em WebP. As imagens antigas permanecem como referência. Não há checkout, agendamento ou entrega operacional.
+Desenvolver uma presença digital acolhedora e funcional para apresentar a marca MIAU, organizar seus produtos e serviços e facilitar o contato pelo WhatsApp. O projeto também demonstra como design de interfaces e desenvolvimento front-end podem trabalhar juntos.
 
-## Publicação no GitHub Pages
-Branch `main`, pasta `/` (raiz), com `.nojekyll`. Não precisa instalar dependências ou executar build.
+## Recursos
 
-## Validação
-Sintaxe JavaScript, caminhos de assets e links internos verificados. Verificados por testes de lógica: filtros sem ativação indevida nos cartões e controle do carrossel (temporizador, navegação, pausa, foco, visibilidade e movimento reduzido). Teste visual automatizado em navegador não realizado nesta sessão; a versão de revisão foi disponibilizada para avaliação visual.
+- Layout responsivo para computadores e dispositivos móveis.
+- Navegação por seções e apresentação da identidade da marca.
+- Vitrine de produtos com filtros por categoria.
+- Seção de serviços com painéis expansíveis.
+- Galeria de imagens com carrossel e visualização ampliada.
+- Chamadas para contato pelo WhatsApp e acesso ao Instagram.
+- Animações de entrada e rolagem com respeito à preferência por movimento reduzido.
+
+## Tecnologias
+
+- **HTML5** — estrutura semântica.
+- **CSS3** — layout responsivo com Grid, Flexbox e animações.
+- **JavaScript (Vanilla)** — filtros, navegação, carrossel, modais e interações.
+- **GSAP e ScrollTrigger** — animações e efeitos acionados pela rolagem.
+- **GitHub Pages** — publicação do projeto.
+
+## Aprendizados
+
+Neste projeto, pratiquei a construção de layouts responsivos, a organização de conteúdo em uma landing page, a manipulação do DOM com JavaScript, a criação de componentes interativos, a navegação acessível por teclado, o controle de animações e a otimização de imagens para a web.
+
+---
+
+**Projeto conceitual de portfólio.** Produtos, serviços, catálogo, endereço, horários e condições de atendimento são demonstrativos e não representam uma operação comercial real.
